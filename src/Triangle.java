@@ -1,7 +1,7 @@
 import java.util.Arrays;
 
 
-public abstract class Triangle {
+public abstract class Triangle implements TwoDObject, HasArea{
     protected Point point1;
     protected Point point2;
     protected Point point3;
@@ -71,7 +71,7 @@ public abstract class Triangle {
     }
 
 
-    public void Move(double xDistance, double yDistance){
+    public void MoveIn2DPlane(double xDistance, double yDistance){
         Point[] corners = {this.point1,this.point2,this.point3};
         for (int i = 0; i < 3; i++) {
             corners[i].xCoordinate += xDistance;
